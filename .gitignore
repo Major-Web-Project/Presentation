@@ -1,0 +1,57 @@
+# Node
+node_modules/
+.env
+*.env*
+
+# Build output
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Dependency directories
+package-lock.json
+yarn.lock
+
+# Misc
+*.log
+*.tmp
+*.swp
+
+# IDE
+.idea/
+*.iml
+
+# Mac
+*.DS_Store
+
+# Windows
+*.exe
+*.dll
+*.bat
+*.cmd
+
+# Test coverage
+coverage/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Public uploads
+public/demo.mp4
